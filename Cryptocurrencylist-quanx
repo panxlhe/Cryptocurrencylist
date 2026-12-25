@@ -20,6 +20,7 @@ HOST-SUFFIX,9ibp.com,Cryptocurrency
 HOST-SUFFIX,aex.com,Cryptocurrency
 HOST-SUFFIX,aicoin.cn,Cryptocurrency
 HOST-SUFFIX,aicoin.com,Cryptocurrency
+HOST-SUFFIX,api-data.bitkeep.com,Cryptocurrency
 HOST-SUFFIX,api.saasexch.co,Cryptocurrency
 HOST-SUFFIX,api.saasexch.info,Cryptocurrency
 HOST-SUFFIX,api.web3modal.org,Cryptocurrency
@@ -64,6 +65,7 @@ HOST-SUFFIX,bnbstatic.com,Cryptocurrency
 HOST-SUFFIX,bntrace.com,Cryptocurrency
 HOST-SUFFIX,bqiapp.com,Cryptocurrency
 HOST-SUFFIX,bqrank.net,Cryptocurrency
+HOST-SUFFIX,bscdnweb.com,Cryptocurrency
 HOST-SUFFIX,byabcde.com,Cryptocurrency
 HOST-SUFFIX,bybdc6.com,Cryptocurrency
 HOST-SUFFIX,bybit.biz,Cryptocurrency
@@ -127,6 +129,8 @@ HOST-SUFFIX,kraken.com,Cryptocurrency
 HOST-SUFFIX,layerswap.io,Cryptocurrency
 HOST-SUFFIX,ledger.com,Cryptocurrency
 HOST-SUFFIX,lista.org,Cryptocurrency
+HOST-SUFFIX,log.noxiaohao.com,Cryptocurrency
+HOST-SUFFIX,madlads.com,Cryptocurrency
 HOST-SUFFIX,mainnet.zklighter.elliot.ai,Cryptocurrency
 HOST-SUFFIX,mav.xyz,Cryptocurrency
 HOST-SUFFIX,mdex.cc,Cryptocurrency
@@ -156,6 +160,7 @@ HOST-SUFFIX,phantom.app,Cryptocurrency
 HOST-SUFFIX,plumenetwork.xyz,Cryptocurrency
 HOST-SUFFIX,privy.io,Cryptocurrency
 HOST-SUFFIX,proxy.opinion.trade,Cryptocurrency
+HOST-SUFFIX,pump.fun,Cryptocurrency
 HOST-SUFFIX,pyme.id,Cryptocurrency
 HOST-SUFFIX,pyme.team,Cryptocurrency
 HOST-SUFFIX,quest3.xyz,Cryptocurrency

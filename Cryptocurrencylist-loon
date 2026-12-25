@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,9ibp.com
 DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,aicoin.cn
 DOMAIN-SUFFIX,aicoin.com
+DOMAIN-SUFFIX,api-data.bitkeep.com
 DOMAIN-SUFFIX,api.saasexch.co
 DOMAIN-SUFFIX,api.saasexch.info
 DOMAIN-SUFFIX,api.web3modal.org
@@ -64,6 +65,7 @@ DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,bqiapp.com
 DOMAIN-SUFFIX,bqrank.net
+DOMAIN-SUFFIX,bscdnweb.com
 DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybit.biz
@@ -127,6 +129,8 @@ DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,layerswap.io
 DOMAIN-SUFFIX,ledger.com
 DOMAIN-SUFFIX,lista.org
+DOMAIN-SUFFIX,log.noxiaohao.com
+DOMAIN-SUFFIX,madlads.com
 DOMAIN-SUFFIX,mainnet.zklighter.elliot.ai
 DOMAIN-SUFFIX,mav.xyz
 DOMAIN-SUFFIX,mdex.cc
@@ -156,6 +160,7 @@ DOMAIN-SUFFIX,phantom.app
 DOMAIN-SUFFIX,plumenetwork.xyz
 DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,proxy.opinion.trade
+DOMAIN-SUFFIX,pump.fun
 DOMAIN-SUFFIX,pyme.id
 DOMAIN-SUFFIX,pyme.team
 DOMAIN-SUFFIX,quest3.xyz
