@@ -1,0 +1,28 @@
+# 富途证券 (Futu / Futubull / Moomoo)
+HOST-SUFFIX,futu5.com,HKStock
+HOST-SUFFIX,futufin.com,HKStock
+HOST-SUFFIX,futuhk.com,HKStock
+HOST-SUFFIX,futuholdings.com,HKStock
+HOST-SUFFIX,futunn.com,HKStock
+HOST-SUFFIX,futuone.com,HKStock
+HOST-SUFFIX,moomoo.com,HKStock
+HOST-KEYWORD,futu,HKStock
+
+# 长桥证券 (Longbridge / LongPort)
+HOST-SUFFIX,lbkrs.com,HKStock
+HOST-SUFFIX,long-bridge.com,HKStock
+HOST-SUFFIX,longbridge.hk,HKStock
+HOST-SUFFIX,longbridge.sg,HKStock
+HOST-SUFFIX,longbridgeapp.com,HKStock
+HOST-SUFFIX,longportapp.com,HKStock
+HOST-SUFFIX,static.lbctrl.com,HKStock
+HOST-KEYWORD,longbridge,HKStock
+HOST-KEYWORD,longport,HKStock
+
+# 老虎证券 (Tiger Brokers)
+HOST-SUFFIX,itiger.com,HKStock
+HOST-SUFFIX,itigerup.com,HKStock
+HOST-SUFFIX,tigerbrokers.com,HKStock
+HOST-SUFFIX,tigerbrokers.com.sg,HKStock
+HOST-SUFFIX,tigerfintech.com,HKStock
+HOST-KEYWORD,tigerbrokers,HKStock
